@@ -1,0 +1,43 @@
+{
+	"@type":"Cube",
+	"Name":"MER",
+	"Dimensions":
+	[
+		{
+			"@id":"Dimensions('Kennzahlen')"
+		},
+		{
+			"@id":"Dimensions('Version')"
+		},
+		{
+			"@id":"Dimensions('Sichtweise')"
+		},
+		{
+			"@id":"Dimensions('Freigabe')"
+		},
+		{
+			"@id":"Dimensions('Zeit')"
+		},
+		{
+			"@id":"Dimensions('Cash_Flow_Datum')"
+		},
+		{
+			"@id":"Dimensions('Produkte')"
+		},
+		{
+			"@id":"Dimensions('Vertrieb')"
+		}
+	],
+	"Rules@Code.link":"MER.rules",
+	"MeasuresDimension":
+	{
+		"@id":"Dimensions('Version')"
+	},
+	"Views@Code.links":
+	[
+		"MER.views/Prüfung Load MER.json",
+		"MER.views/View_MER_aPrüfung.json",
+		"MER.views/View_MER_Entwicklung.json",
+		"MER.views/View_MER_Test.json"
+	]
+}

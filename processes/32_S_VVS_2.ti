@@ -1,0 +1,16 @@
+#region Metadata
+
+
+
+if (DimensionElementExists( 'Vertrieb', vChild )=0);
+   DimensionElementInsertDirect( 'Vertrieb','', vCHILD, 'N' );
+   DimensionElementComponentAddDirect ('Vertrieb' , vPARENT ,  vCHILD, 1);
+endif;
+
+
+#endregion
+#region Data
+
+AttrPuts (vName , 'Vertrieb' , vChild , 'Caption'); 
+AttrPuts ('AVS' , 'Vertrieb' , vChild , 'Typ'); 
+#endregion

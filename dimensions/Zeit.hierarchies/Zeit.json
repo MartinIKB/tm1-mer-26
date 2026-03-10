@@ -1,0 +1,42 @@
+{
+	"@type":"Hierarchy",
+	"Name":"Zeit",
+	"Elements":
+	[
+		{
+			"Name":"Zeit",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"GJ_2026",
+			"Type":"Consolidated"
+		},
+		{
+			"Name":"Stichtag: 31.01.2026",
+			"Type":"Numeric"
+		},
+		{
+			"Name":"Stichtag: 28.02.2026",
+			"Type":"Numeric"
+		}
+	],
+	"Edges":
+	[
+		{
+			"ParentName":"Zeit",
+			"ComponentName":"GJ_2026",
+			"Weight":0
+		},
+		{
+			"ParentName":"GJ_2026",
+			"ComponentName":"Stichtag: 31.01.2026",
+			"Weight":0
+		},
+		{
+			"ParentName":"GJ_2026",
+			"ComponentName":"Stichtag: 28.02.2026",
+			"Weight":0
+		}
+	],
+	"Subsets@Code.links":[]
+}

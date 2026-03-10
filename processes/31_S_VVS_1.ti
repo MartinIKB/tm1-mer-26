@@ -1,0 +1,27 @@
+#region Prolog
+
+#endregion
+#region Metadata
+
+if (vChild@<>'Vertrieb');
+
+    if (DimensionElementExists( 'Vertrieb',vParent )=0);
+        DimensionElementInsertDirect( 'Vertrieb', '', vParent, vSType );
+    endif;
+    if (DimensionElementExists( 'Vertrieb',vChild )=0);
+        DimensionElementInsertDirect( 'Vertrieb', '', vChild, vSType );
+    endif;
+
+    if (ELPAR( 'Vertrieb', vChild,1)@<>'');
+        DimensionElementComponentDeleteDirect( 'Vertrieb', ELPAR( 'Vertrieb', vChild,1), vChild );
+    endif; 
+    DimensionElementComponentAddDirect ('Vertrieb' , vPARENT ,  vChild, stringtonumber(vKonsolidierungsfaktor));
+
+    
+endif;
+#endregion
+#region Data
+
+AttrPuts (vAlias , 'Vertrieb' , vChild , 'Caption');
+AttrPutS( vAttribut, 'Vertrieb', vChild, 'Typ' );
+#endregion
